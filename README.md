@@ -2,6 +2,15 @@
 
 Una aplicación interactiva desarrollada con Angular que ayuda a niños españoles de primaria a mejorar su ortografía, con enfoque especial en la identificación de sílabas tónicas y clasificación de palabras según su acentuación (agudas, llanas, esdrújulas).
 
+## ✨ Versión 2.0 - Novedades
+
+- ✅ **Botón Terminar**: Finaliza ejercicios en cualquier momento
+- ✅ **Modal de Resultados**: Muestra estadísticas finales con precisión
+- ✅ **Mensajes Motivacionales**: Retroalimentación personalizada por desempeño
+- ✅ **160 Palabras**: Base de datos expandida (32 por nivel)
+- ✅ **Sílabas Verificadas**: Todas las divisiones silábicas corregidas
+- ✅ **Repetir Ejercicio**: Opción para reintentar con nuevas palabras
+
 ## 🎯 Características
 
 ### Componentes Principales
@@ -10,11 +19,14 @@ Una aplicación interactiva desarrollada con Angular que ayuda a niños español
    - Selector de curso (2º a 6º de primaria)
    - Menú de selección de ejercicios
    - Gestión del flujo de navegación
+   - **Panel de resultados global** con estadísticas
 
 2. **AccentuationComponent** - Ejercicio de identificación de sílabas tónicas
    - Los estudiantes seleccionan la sílaba con el golpe de voz
    - Retroalimentación inmediata
    - Contador de aciertos
+   - **Botón "Terminar" para finalizar en cualquier momento**
+   - **Modal de confirmación con resultados**
    - Palabras adaptadas por nivel educativo
 
 3. **ClassificationComponent** - Ejercicio de clasificación de palabras
@@ -22,19 +34,41 @@ Una aplicación interactiva desarrollada con Angular que ayuda a niños español
    - Explicaciones detalladas de cada categoría
    - Análisis de sílabas
    - Sistema de puntuación
+   - **Botón "Terminar" idéntico al de acentuación**
+   - **Modal de resultados con estadísticas**
 
 4. **WordService** - Servicio de gestión de datos
-   - Base de datos de palabras por curso (2º-6º)
+   - Base de datos de **160 palabras** (expandido de 50)
+   - **32 palabras por nivel de grado**
+   - Todas las sílabas verificadas y corregidas
    - Clasificación de palabras por tipo
    - Selección aleatoria de ejercicios
 
 ### Niveles Educativos
 
-- **2º de Primaria (6-7 años)**: Palabras simples y comunes
-- **3º de Primaria (8-9 años)**: Palabras moderadamente complejas
-- **4º de Primaria (9-10 años)**: Introducción a esdrújulas
-- **5º de Primaria (10-11 años)**: Mayor complejidad
-- **6º de Primaria (11-12 años)**: Palabras complejas y derivadas
+- **2º de Primaria (6-7 años)**: 32 palabras simples y comunes
+- **3º de Primaria (8-9 años)**: 32 palabras moderadamente complejas
+- **4º de Primaria (9-10 años)**: 32 palabras con introducción a esdrújulas
+- **5º de Primaria (10-11 años)**: 32 palabras con mayor complejidad
+- **6º de Primaria (11-12 años)**: 32 palabras complejas y derivadas
+
+### Sistema de Resultados
+
+**Estadísticas Mostradas:**
+- Preguntas totales contestadas
+- Número de aciertos
+- Porcentaje de precisión
+
+**Mensajes Motivacionales:**
+- 100%: "¡Excelente! ¡Eres una máquina! 🌟"
+- 90-99%: "¡Muy bien! ¡Vas muy bien! 🎉"
+- 75-89%: "¡Bien! Sigue practicando. 👍"
+- 60-74%: "Lo estás intentando bien. Practica más. 💪"
+- <60%: "Sigue intentando, mejorarás. 🚀"
+
+**Opciones Post-Ejercicio:**
+- 🔄 **Repetir Ejercicio**: Reinicia con nuevas palabras
+- 📋 **Volver al Menú**: Selecciona otro ejercicio o grado
 
 ## 🚀 Desarrollo
 
@@ -49,6 +83,8 @@ npm install
 ```bash
 ng serve
 ```
+
+Navega a `http://localhost:4200/` para acceder a la aplicación.
 
 Navega a `http://localhost:4200/`. La aplicación se recargará automáticamente si cambias los archivos.
 
