@@ -1,27 +1,153 @@
-# Ortography
+# Ortografía - Aplicación Educativa para Niños de Primaria
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.4.
+Una aplicación interactiva desarrollada con Angular que ayuda a niños españoles de primaria a mejorar su ortografía, con enfoque especial en la identificación de sílabas tónicas y clasificación de palabras según su acentuación (agudas, llanas, esdrújulas).
 
-## Development server
+## 🎯 Características
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+### Componentes Principales
 
-## Code scaffolding
+1. **OrtographyComponent** - Componente contenedor principal
+   - Selector de curso (2º a 6º de primaria)
+   - Menú de selección de ejercicios
+   - Gestión del flujo de navegación
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+2. **AccentuationComponent** - Ejercicio de identificación de sílabas tónicas
+   - Los estudiantes seleccionan la sílaba con el golpe de voz
+   - Retroalimentación inmediata
+   - Contador de aciertos
+   - Palabras adaptadas por nivel educativo
 
-## Build
+3. **ClassificationComponent** - Ejercicio de clasificación de palabras
+   - Clasificación en categorías: Agudas, Llanas, Esdrújulas
+   - Explicaciones detalladas de cada categoría
+   - Análisis de sílabas
+   - Sistema de puntuación
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+4. **WordService** - Servicio de gestión de datos
+   - Base de datos de palabras por curso (2º-6º)
+   - Clasificación de palabras por tipo
+   - Selección aleatoria de ejercicios
 
-## Running unit tests
+### Niveles Educativos
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+- **2º de Primaria (6-7 años)**: Palabras simples y comunes
+- **3º de Primaria (8-9 años)**: Palabras moderadamente complejas
+- **4º de Primaria (9-10 años)**: Introducción a esdrújulas
+- **5º de Primaria (10-11 años)**: Mayor complejidad
+- **6º de Primaria (11-12 años)**: Palabras complejas y derivadas
 
-## Running end-to-end tests
+## 🚀 Desarrollo
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+### Instalación
 
-## Further help
+```bash
+npm install
+```
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+### Servidor de Desarrollo
+
+```bash
+ng serve
+```
+
+Navega a `http://localhost:4200/`. La aplicación se recargará automáticamente si cambias los archivos.
+
+### Compilar
+
+```bash
+ng build
+```
+
+Los artefactos compilados se guardarán en el directorio `dist/`.
+
+### Tests
+
+```bash
+ng test
+```
+
+## 📁 Estructura del Proyecto
+
+```
+src/app/
+├── components/
+│   ├── accentuation/
+│   │   ├── accentuation.component.ts
+│   │   ├── accentuation.component.html
+│   │   └── accentuation.component.css
+│   ├── classification/
+│   │   ├── classification.component.ts
+│   │   ├── classification.component.html
+│   │   └── classification.component.css
+│   └── ortography/
+│       ├── ortography.component.ts
+│       ├── ortography.component.html
+│       └── ortography.component.css
+├── services/
+│   └── word.service.ts
+├── app.component.ts
+├── app.component.html
+├── app.component.css
+├── app.module.ts
+└── app-routing.module.ts
+```
+
+## 🎓 Cómo Usar la Aplicación
+
+1. **Seleccionar Curso**: El usuario elige su nivel educativo (2º a 6º de primaria)
+2. **Elegir Ejercicio**:
+   - **Identificar Sílaba Tónica**: Señala cuál es la sílaba que se pronuncia con más fuerza
+   - **Clasificar Palabras**: Categoriza las palabras según su acentuación
+3. **Resolver Ejercicios**: Interactúa con la aplicación y recibe retroalimentación
+4. **Ver Progreso**: Visualiza tu puntuación y precisión en tiempo real
+
+## 🎨 Características de Diseño
+
+- **Interfaz intuitiva** diseñada para niños
+- **Colores vibrantes** y animaciones atractivas
+- **Responsive**: Compatible con dispositivos móviles y tablets
+- **Retroalimentación clara**: Respuestas correctas/incorrectas con explicaciones
+- **Gamificación**: Sistema de puntos y progreso
+
+## 📚 Contenido Educativo
+
+### Palabras Incluidas
+
+La aplicación incluye más de 50 palabras carefully seleccionadas y clasificadas según:
+- Nivel educativo
+- Tipo de acentuación (aguda, llana, esdrújula)
+- Complejidad y relevancia educativa
+
+### Conceptos Enseñados
+
+- **Sílaba Tónica**: La sílaba que se pronuncia con más intensidad
+- **Palabras Agudas**: Acento en la última sílaba
+- **Palabras Llanas**: Acento en la penúltima sílaba
+- **Palabras Esdrújulas**: Acento en la antepenúltima sílaba
+
+## 🛠️ Tecnologías Utilizadas
+
+- Angular 16
+- TypeScript
+- HTML5
+- CSS3
+- RxJS
+
+## 📝 Requisitos
+
+- Node.js 16+
+- Angular CLI 16+
+- npm o yarn
+
+## 🤝 Contribuciones
+
+Las contribuciones son bienvenidas. Por favor, abre un issue o un pull request para sugerir mejoras.
+
+## 📄 Licencia
+
+Este proyecto está disponible bajo licencia MIT.
+
+---
+
+**Nota**: Esta aplicación está diseñada específicamente para el contexto educativo español y utiliza la nomenclatura y conceptos de ortografía de acuerdo con la Real Academia Española (RAE).
+

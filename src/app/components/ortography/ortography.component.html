@@ -1,0 +1,109 @@
+<div class="ortography-container">
+  <!-- Selección de Curso -->
+  <div *ngIf="!selectedGrade" class="grade-selection">
+    <h1>Mejora tu Ortografía</h1>
+    <p class="subtitle">Selecciona tu curso para comenzar</p>
+    
+    <div class="grades-grid">
+      <button 
+        *ngFor="let grade of grades"
+        (click)="selectGrade(grade.value)"
+        class="grade-button"
+        [attr.aria-label]="'Seleccionar ' + grade.label">
+        <span class="grade-number">{{ grade.value }}º</span>
+        <span class="grade-label">{{ grade.label }}</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Menú de Ejercicios -->
+  <div *ngIf="selectedGrade && !showAccentuationExercise && !showClassificationExercise && !showResultsModal" class="exercise-menu">
+    <div class="header">
+      <button class="back-btn" (click)="goBack()">← Atrás</button>
+      <h2>{{ getGradeLabel() }}</h2>
+    </div>
+    
+    <p class="menu-subtitle">¿Qué ejercicio deseas realizar?</p>
+    
+    <div class="exercise-cards">
+      <div class="exercise-card">
+        <h3>🎯 Identificar la Sílaba Tónica</h3>
+        <p>Encuentra cuál es la sílaba con el golpe de voz en cada palabra</p>
+        <button 
+          (click)="startAccentuationExercise()"
+          class="exercise-btn primary">
+          Comenzar
+        </button>
+      </div>
+
+      <div class="exercise-card">
+        <h3>📊 Clasificar Palabras</h3>
+        <p>Clasifica las palabras en agudas, llanas o esdrújulas</p>
+        <button 
+          (click)="startClassificationExercise()"
+          class="exercise-btn secondary">
+          Comenzar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ejercicio de Acentuación -->
+  <div *ngIf="showAccentuationExercise && selectedGrade">
+    <div class="header">
+      <button class="back-btn" (click)="backToExerciseSelection()">← Atrás</button>
+      <h2>Identificar la Sílaba Tónica</h2>
+    </div>
+    <app-accentuation 
+      [grade]="selectedGrade"
+      (finishExercise)="onAccentuationFinish($event)">
+    </app-accentuation>
+  </div>
+
+  <!-- Ejercicio de Clasificación -->
+  <div *ngIf="showClassificationExercise && selectedGrade">
+    <div class="header">
+      <button class="back-btn" (click)="backToExerciseSelection()">← Atrás</button>
+      <h2>Clasificar Palabras</h2>
+    </div>
+    <app-classification 
+      [grade]="selectedGrade"
+      (finishExercise)="onClassificationFinish($event)">
+    </app-classification>
+  </div>
+
+  <!-- Modal de Resultados -->
+  <div *ngIf="showResultsModal && exerciseResults" class="results-modal-overlay">
+    <div class="results-modal">
+      <h2>📊 Resultados del Ejercicio</h2>
+      
+      <div class="performance-section">
+        <div class="result-stat">
+          <span class="stat-label">Preguntas totales:</span>
+          <span class="stat-value">{{ exerciseResults.total }}</span>
+        </div>
+        <div class="result-stat">
+          <span class="stat-label">Aciertos:</span>
+          <span class="stat-value">{{ exerciseResults.score }}</span>
+        </div>
+        <div class="result-stat">
+          <span class="stat-label">Precisión:</span>
+          <span class="stat-value accuracy-value">{{ exerciseResults.percentage }}%</span>
+        </div>
+      </div>
+
+      <div class="performance-message">
+        <p>{{ getPerformanceMessage() }}</p>
+      </div>
+
+      <div class="results-buttons">
+        <button class="btn-retake" (click)="retakeExercise()">
+          🔄 Repetir Ejercicio
+        </button>
+        <button class="btn-menu" (click)="backToExerciseSelection()">
+          📋 Volver al Menú
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
