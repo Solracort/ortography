@@ -20,25 +20,30 @@ export class AccentuationComponent implements OnInit {
   showFeedback = false;
   feedbackMessage = '';
   showFinishModal = false;
+  currentWordIndex = 0;
+  maxQuestions = 10;
 
   private words: Word[] = [];
+  private sessionWords: Word[] = [];
 
   constructor(private wordService: WordService) {}
 
   ngOnInit(): void {
-    this.loadWords();
+    this.loadSessionWords();
     this.loadNextWord();
   }
 
-  loadWords(): void {
-    this.words = this.wordService.getWordsByGrade(this.grade);
+  loadSessionWords(): void {
+    // Selecciona 10 palabras aleatorias para esta sesión
+    this.sessionWords = this.wordService.getRandomWordsForSession(this.grade, 10);
   }
 
   loadNextWord(): void {
-    if (this.words.length === 0) {
+    if (this.currentWordIndex >= this.sessionWords.length) {
       return;
     }
-    this.currentWord = this.words[Math.floor(Math.random() * this.words.length)];
+    this.currentWord = this.sessionWords[this.currentWordIndex];
+    this.currentWordIndex++;
     this.selectedSyllableIndex = null;
     this.isAnswerSubmitted = false;
     this.showFeedback = false;
