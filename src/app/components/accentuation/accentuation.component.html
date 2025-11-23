@@ -1,74 +1,90 @@
 <div class="accentuation-container">
-  <div class="progress-bar-container">
-    <div class="score-info">
-      <span class="score">Aciertos: {{ score }}/{{ totalQuestions }}</span>
-      <span class="accuracy">Precisión: {{ getAccuracyPercentage() }}%</span>
-      <button class="finish-btn" (click)="finishButtonClicked()" *ngIf="totalQuestions > 0">
-        ✓ Terminar
-      </button>
-    </div>
-    <div class="progress-bar">
-      <div class="progress-fill" [style.width.%]="progressPercentage"></div>
+  <!-- Selector de número de preguntas -->
+  <div *ngIf="showQuestionSelector" class="question-selector">
+    <div class="selector-box">
+      <h2>Selecciona el número de preguntas</h2>
+      <div class="button-grid">
+        <button (click)="startExercise(5)" class="num-btn">5 preguntas</button>
+        <button (click)="startExercise(10)" class="num-btn">10 preguntas</button>
+        <button (click)="startExercise(15)" class="num-btn">15 preguntas</button>
+        <button (click)="startExercise(20)" class="num-btn">20 preguntas</button>
+      </div>
     </div>
   </div>
 
-  <div *ngIf="currentWord" class="exercise-box">
-    <h3>Selecciona la sílaba con el golpe de voz (tónica)</h3>
-    
-    <div class="word-display">
-      <p class="instruction">¿Cuál es la sílaba tónica?</p>
-      <div class="syllables-container">
-        <button
-          *ngFor="let syllable of currentWord.syllables; let i = index"
-          (click)="selectSyllable(i)"
-          [class.selected]="selectedSyllableIndex === i"
-          [disabled]="isAnswerSubmitted"
-          class="syllable-btn">
-          {{ syllable }}
+  <!-- Ejercicio -->
+  <div *ngIf="!showQuestionSelector" class="exercise-wrapper">
+    <div class="progress-bar-container">
+      <div class="score-info">
+        <span class="score">Aciertos: {{ score }}/{{ totalQuestions }}</span>
+        <span class="accuracy">Precisión: {{ getAccuracyPercentage() }}%</span>
+        <button class="finish-btn" (click)="finishButtonClicked()" *ngIf="totalQuestions > 0">
+          ✓ Terminar
         </button>
       </div>
-    </div>
-
-    <div *ngIf="showFeedback" class="feedback" [class.correct]="isCorrect" [class.incorrect]="!isCorrect">
-      <p>{{ feedbackMessage }}</p>
-      <p class="word-info">Palabra completa: <strong>{{ currentWord.text }}</strong></p>
-      <p class="word-type">Tipo: <strong>{{ currentWord.type | uppercase }}</strong></p>
-    </div>
-
-    <div class="button-group">
-      <button
-        *ngIf="!isAnswerSubmitted"
-        (click)="submitAnswer()"
-        [disabled]="selectedSyllableIndex === null"
-        class="submit-btn">
-        Verificar
-      </button>
-
-      <button
-        *ngIf="isAnswerSubmitted"
-        (click)="nextQuestion()"
-        class="next-btn">
-        Siguiente
-      </button>
-    </div>
-
-    <div class="hint-box">
-      <p><strong>💡 Pista:</strong> La sílaba tónica es la que se pronuncia con más fuerza.</p>
-    </div>
-  </div>
-
-  <!-- Modal de confirmación para terminar -->
-  <div *ngIf="showFinishModal" class="modal-overlay">
-    <div class="modal-content">
-      <h2>¿Deseas Terminar?</h2>
-      <div class="final-stats">
-        <p>Preguntas contestadas: <strong>{{ totalQuestions }}</strong></p>
-        <p>Aciertos: <strong>{{ score }}</strong></p>
-        <p>Precisión: <strong>{{ getAccuracyPercentage() }}%</strong></p>
+      <div class="progress-bar">
+        <div class="progress-fill" [style.width.%]="progressPercentage"></div>
       </div>
-      <div class="modal-buttons">
-        <button class="btn-confirm" (click)="confirmFinish()">Sí, terminar</button>
-        <button class="btn-cancel" (click)="cancelFinish()">Cancelar</button>
+    </div>
+
+    <div *ngIf="currentWord" class="exercise-box">
+      <h3>Selecciona la sílaba con el golpe de voz (tónica)</h3>
+      
+      <div class="word-display">
+        <p class="instruction">¿Cuál es la sílaba tónica?</p>
+        <div class="syllables-container">
+          <button
+            *ngFor="let syllable of currentWord.syllables; let i = index"
+            (click)="selectSyllable(i)"
+            [class.selected]="selectedSyllableIndex === i"
+            [disabled]="isAnswerSubmitted"
+            class="syllable-btn">
+            {{ syllable }}
+          </button>
+        </div>
+      </div>
+
+      <div *ngIf="showFeedback" class="feedback" [class.correct]="isCorrect" [class.incorrect]="!isCorrect">
+        <p>{{ feedbackMessage }}</p>
+        <p class="word-info">Palabra completa: <strong>{{ currentWord.text }}</strong></p>
+        <p class="word-type">Tipo: <strong>{{ currentWord.type | uppercase }}</strong></p>
+      </div>
+
+      <div class="button-group">
+        <button
+          *ngIf="!isAnswerSubmitted"
+          (click)="submitAnswer()"
+          [disabled]="selectedSyllableIndex === null"
+          class="submit-btn">
+          Verificar
+        </button>
+
+        <button
+          *ngIf="isAnswerSubmitted"
+          (click)="nextQuestion()"
+          class="next-btn">
+          Siguiente
+        </button>
+      </div>
+
+      <div class="hint-box">
+        <p><strong>💡 Pista:</strong> La sílaba tónica es la que se pronuncia con más fuerza.</p>
+      </div>
+    </div>
+
+    <!-- Modal de confirmación para terminar -->
+    <div *ngIf="showFinishModal" class="modal-overlay">
+      <div class="modal-content">
+        <h2>¿Deseas Terminar?</h2>
+        <div class="final-stats">
+          <p>Preguntas contestadas: <strong>{{ totalQuestions }}</strong></p>
+          <p>Aciertos: <strong>{{ score }}</strong></p>
+          <p>Precisión: <strong>{{ getAccuracyPercentage() }}%</strong></p>
+        </div>
+        <div class="modal-buttons">
+          <button class="btn-confirm" (click)="confirmFinish()">Sí, terminar</button>
+          <button class="btn-cancel" (click)="cancelFinish()">Cancelar</button>
+        </div>
       </div>
     </div>
   </div>

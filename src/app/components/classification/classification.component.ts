@@ -22,6 +22,8 @@ export class ClassificationComponent implements OnInit {
   showFinishModal = false;
   currentWordIndex = 0;
   maxQuestions = 10;
+  showQuestionSelector = true;
+  selectedNumQuestions = 10;
 
   wordTypes = [
     { value: 'aguda', label: 'AGUDA', description: 'Acento en la última sílaba' },
@@ -34,13 +36,20 @@ export class ClassificationComponent implements OnInit {
   constructor(private wordService: WordService) {}
 
   ngOnInit(): void {
+    // No cargar palabras hasta que se seleccione el número de preguntas
+  }
+
+  startExercise(numQuestions: number): void {
+    this.selectedNumQuestions = numQuestions;
+    this.maxQuestions = numQuestions;
+    this.showQuestionSelector = false;
     this.loadSessionWords();
     this.loadNextWord();
   }
 
   loadSessionWords(): void {
-    // Selecciona 10 palabras aleatorias para esta sesión
-    this.sessionWords = this.wordService.getRandomWordsForSession(this.grade, 10);
+    // Selecciona N palabras aleatorias para esta sesión
+    this.sessionWords = this.wordService.getRandomWordsForSession(this.grade, this.selectedNumQuestions);
   }
 
   loadNextWord(): void {
