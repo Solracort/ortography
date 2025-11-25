@@ -13,6 +13,7 @@ interface ExerciseResult {
 })
 export class OrtographyComponent implements OnInit {
   selectedGrade: number | null = null;
+  showGradeSelection = false;
   grades = [
     { value: 2, label: '2º de Primaria (6-7 años)' },
     { value: 3, label: '3º de Primaria (8-9 años)' },
@@ -31,6 +32,10 @@ export class OrtographyComponent implements OnInit {
 
   ngOnInit(): void {
     // Inicializar con un curso por defecto si es necesario
+  }
+
+  showGrades(): void {
+    this.showGradeSelection = true;
   }
 
   selectGrade(grade: number): void {

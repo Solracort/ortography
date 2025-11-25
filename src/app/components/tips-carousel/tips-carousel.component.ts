@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, Output, EventEmitter } from '@angular/core';
 import { Router } from '@angular/router';
 
 @Component({
@@ -7,6 +7,8 @@ import { Router } from '@angular/router';
   styleUrls: ['./tips-carousel.component.css']
 })
 export class TipsCarouselComponent implements OnInit {
+  @Output() accessExercises = new EventEmitter<void>();
+
   tips = [
     {
       title: 'Palabras Agudas',
@@ -75,11 +77,7 @@ export class TipsCarouselComponent implements OnInit {
   }
 
   goToExercises(): void {
-    // Scroll to the exercises section
-    const exercisesSection = document.querySelector('app-ortography');
-    if (exercisesSection) {
-      exercisesSection.scrollIntoView({ behavior: 'smooth' });
-    }
+    this.accessExercises.emit();
   }
 }
 

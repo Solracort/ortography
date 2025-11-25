@@ -1,6 +1,6 @@
 <div class="ortography-container">
   <!-- Selección de Curso -->
-  <div *ngIf="!selectedGrade" class="grade-selection">
+  <div *ngIf="showGradeSelection && !selectedGrade" class="grade-selection">
     <h1>Mejora tu Ortografía</h1>
     <p class="subtitle">Selecciona tu curso para comenzar</p>
     
@@ -17,7 +17,7 @@
   </div>
 
   <!-- Menú de Ejercicios -->
-  <div *ngIf="selectedGrade && !showAccentuationExercise && !showClassificationExercise && !showResultsModal" class="exercise-menu">
+  <div *ngIf="showGradeSelection && selectedGrade && !showAccentuationExercise && !showClassificationExercise && !showResultsModal" class="exercise-menu">
     <div class="header">
       <button class="back-btn" (click)="goBack()">← Atrás</button>
       <h2>{{ getGradeLabel() }}</h2>
