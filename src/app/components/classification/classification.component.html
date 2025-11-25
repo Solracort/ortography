@@ -1,18 +1,33 @@
 <div class="classification-container">
-  <div class="progress-bar-container">
-    <div class="score-info">
-      <span class="score">Aciertos: {{ score }}/{{ totalQuestions }}</span>
-      <span class="accuracy">Precisión: {{ getAccuracyPercentage() }}%</span>
-      <button class="finish-btn" (click)="finishButtonClicked()" *ngIf="totalQuestions > 0">
-        ✓ Terminar
-      </button>
-    </div>
-    <div class="progress-bar">
-      <div class="progress-fill" [style.width.%]="progressPercentage"></div>
+  <!-- Selector de número de preguntas -->
+  <div *ngIf="showQuestionSelector" class="question-selector">
+    <div class="selector-box">
+      <h2>Selecciona el número de preguntas</h2>
+      <div class="button-grid">
+        <button (click)="startExercise(5)" class="num-btn">5 preguntas</button>
+        <button (click)="startExercise(10)" class="num-btn">10 preguntas</button>
+        <button (click)="startExercise(15)" class="num-btn">15 preguntas</button>
+        <button (click)="startExercise(20)" class="num-btn">20 preguntas</button>
+      </div>
     </div>
   </div>
 
-  <div *ngIf="currentWord" class="exercise-box">
+  <!-- Ejercicio -->
+  <div *ngIf="!showQuestionSelector" class="exercise-wrapper">
+    <div class="progress-bar-container">
+      <div class="score-info">
+        <span class="score">Aciertos: {{ score }}/{{ totalQuestions }}</span>
+        <span class="accuracy">Precisión: {{ getAccuracyPercentage() }}%</span>
+        <button class="finish-btn" (click)="finishButtonClicked()" *ngIf="totalQuestions > 0">
+          ✓ Terminar
+        </button>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" [style.width.%]="progressPercentage"></div>
+      </div>
+    </div>
+
+    <div *ngIf="currentWord" class="exercise-box">
     <h3>¿Cómo clasificas esta palabra?</h3>
     
     <div class="word-display">
@@ -78,6 +93,7 @@
         <li><strong>ESDRÚJULA:</strong> Acento en la antepenúltima sílaba (pá-ja-ro)</li>
       </ul>
     </div>
+  </div>
   </div>
 
   <!-- Modal de confirmación para terminar -->

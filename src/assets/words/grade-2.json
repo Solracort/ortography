@@ -30,5 +30,14 @@
   { "text": "color", "syllables": ["co", "lor"], "stressedSyllableIndex": 1, "type": "aguda", "grade": 2 },
   { "text": "sabor", "syllables": ["sa", "bor"], "stressedSyllableIndex": 1, "type": "aguda", "grade": 2 },
   { "text": "amor", "syllables": ["a", "mor"], "stressedSyllableIndex": 1, "type": "aguda", "grade": 2 },
-  { "text": "favor", "syllables": ["fa", "vor"], "stressedSyllableIndex": 1, "type": "aguda", "grade": 2 }
+  { "text": "favor", "syllables": ["fa", "vor"], "stressedSyllableIndex": 1, "type": "aguda", "grade": 2 },
+  { "text": "magico", "syllables": ["ma", "gi", "co"], "stressedSyllableIndex": 0, "type": "esdrujula", "grade": 2 },
+  { "text": "musica", "syllables": ["mu", "si", "ca"], "stressedSyllableIndex": 0, "type": "esdrujula", "grade": 2 },
+  { "text": "pajaro", "syllables": ["pa", "ja", "ro"], "stressedSyllableIndex": 0, "type": "esdrujula", "grade": 2 },
+  { "text": "nino", "syllables": ["ni", "no"], "stressedSyllableIndex": 0, "type": "llana", "grade": 2 },
+  { "text": "lampara", "syllables": ["lam", "pa", "ra"], "stressedSyllableIndex": 0, "type": "esdrujula", "grade": 2 },
+  { "text": "araña", "syllables": ["a", "ra", "na"], "stressedSyllableIndex": 0, "type": "esdrujula", "grade": 2 },
+  { "text": "acrobata", "syllables": ["a", "cro", "ba", "ta"], "stressedSyllableIndex": 0, "type": "llana", "grade": 2 },
+  { "text": "agil", "syllables": ["a", "gil"], "stressedSyllableIndex": 1, "type": "aguda", "grade": 2 },
+  { "text": "angulo", "syllables": ["an", "gu", "lo"], "stressedSyllableIndex": 0, "type": "esdrujula", "grade": 2 }
 ]

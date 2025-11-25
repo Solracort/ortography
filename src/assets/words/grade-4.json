@@ -1,7 +1,7 @@
 [
   { "text": "problema", "syllables": ["pro", "ble", "ma"], "stressedSyllableIndex": 0, "type": "llana", "grade": 4 },
   { "text": "sistema", "syllables": ["sis", "te", "ma"], "stressedSyllableIndex": 0, "type": "llana", "grade": 4 },
-  { "text": "maquina", "syllables": ["ma", "qui", "na"], "stressedSyllableIndex": 0, "type": "llana", "grade": 4 },
+  { "text": "maquina", "syllables": ["ma", "qui", "na"], "stressedSyllableIndex": 0, "type": "esdrujula", "grade": 4 },
   { "text": "teoria", "syllables": ["te", "o", "ri", "a"], "stressedSyllableIndex": 2, "type": "llana", "grade": 4 },
   { "text": "memoria", "syllables": ["me", "mo", "ria"], "stressedSyllableIndex": 1, "type": "llana", "grade": 4 },
   { "text": "historia", "syllables": ["his", "to", "ria"], "stressedSyllableIndex": 0, "type": "llana", "grade": 4 },
@@ -30,5 +30,11 @@
   { "text": "dificultad", "syllables": ["di", "fi", "cul", "tad"], "stressedSyllableIndex": 2, "type": "aguda", "grade": 4 },
   { "text": "inteligencia", "syllables": ["in", "te", "li", "gen", "cia"], "stressedSyllableIndex": 2, "type": "llana", "grade": 4 },
   { "text": "pausa", "syllables": ["pau", "sa"], "stressedSyllableIndex": 0, "type": "llana", "grade": 4 },
-  { "text": "causa", "syllables": ["cau", "sa"], "stressedSyllableIndex": 0, "type": "llana", "grade": 4 }
+  { "text": "causa", "syllables": ["cau", "sa"], "stressedSyllableIndex": 0, "type": "llana", "grade": 4 },
+  { "text": "biologia", "syllables": ["bio", "lo", "gia"], "stressedSyllableIndex": 2, "type": "llana", "grade": 4 },
+  { "text": "geografia", "syllables": ["geo", "gra", "fia"], "stressedSyllableIndex": 2, "type": "llana", "grade": 4 },
+  { "text": "quimica", "syllables": ["qui", "mi", "ca"], "stressedSyllableIndex": 0, "type": "esdrujula", "grade": 4 },
+  { "text": "fisica", "syllables": ["fi", "si", "ca"], "stressedSyllableIndex": 0, "type": "esdrujula", "grade": 4 },
+  { "text": "mecanica", "syllables": ["me", "ca", "ni", "ca"], "stressedSyllableIndex": 1, "type": "esdrujula", "grade": 4 },
+  { "text": "dinamica", "syllables": ["di", "na", "mi", "ca"], "stressedSyllableIndex": 1, "type": "esdrujula", "grade": 4 }
 ]

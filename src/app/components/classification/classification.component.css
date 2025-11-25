@@ -4,6 +4,61 @@
   margin: 20px auto;
 }
 
+/* Selector de preguntas */
+.question-selector {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  animation: fadeIn 0.5s ease;
+}
+
+.selector-box {
+  background: white;
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.selector-box h2 {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 1.5em;
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.num-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 20px 15px;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.num-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.5);
+}
+
+.num-btn:active {
+  transform: translateY(-1px);
+}
+
+.exercise-wrapper {
+  animation: fadeIn 0.5s ease;
+}
+
 .progress-bar-container {
   margin-bottom: 30px;
 }

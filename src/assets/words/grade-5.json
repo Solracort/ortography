@@ -30,5 +30,12 @@
   { "text": "flexibilidad", "syllables": ["fle", "xi", "bi", "li", "dad"], "stressedSyllableIndex": 3, "type": "aguda", "grade": 5 },
   { "text": "compatibilidad", "syllables": ["com", "pa", "ti", "bi", "li", "dad"], "stressedSyllableIndex": 4, "type": "aguda", "grade": 5 },
   { "text": "estabilidad", "syllables": ["es", "ta", "bi", "li", "dad"], "stressedSyllableIndex": 2, "type": "aguda", "grade": 5 },
-  { "text": "mobilidad", "syllables": ["mo", "bi", "li", "dad"], "stressedSyllableIndex": 1, "type": "aguda", "grade": 5 }
+  { "text": "mobilidad", "syllables": ["mo", "bi", "li", "dad"], "stressedSyllableIndex": 1, "type": "aguda", "grade": 5 },
+  { "text": "cascara", "syllables": ["cas", "ca", "ra"], "stressedSyllableIndex": 0, "type": "esdrujula", "grade": 5 },
+  { "text": "fantastico", "syllables": ["fan", "tas", "ti", "co"], "stressedSyllableIndex": 1, "type": "esdrujula", "grade": 5 },
+  { "text": "practica", "syllables": ["prac", "ti", "ca"], "stressedSyllableIndex": 0, "type": "esdrujula", "grade": 5 },
+  { "text": "relampago", "syllables": ["re", "lam", "pa", "go"], "stressedSyllableIndex": 0, "type": "esdrujula", "grade": 5 },
+  { "text": "tuneles", "syllables": ["tu", "ne", "les"], "stressedSyllableIndex": 0, "type": "esdrujula", "grade": 5 },
+  { "text": "basico", "syllables": ["ba", "si", "co"], "stressedSyllableIndex": 0, "type": "esdrujula", "grade": 5 },
+  { "text": "trafico", "syllables": ["tra", "fi", "co"], "stressedSyllableIndex": 0, "type": "esdrujula", "grade": 5 }
 ]

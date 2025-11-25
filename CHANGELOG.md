@@ -1,5 +1,43 @@
 # Registro de Cambios - Ortografía App
 
+## Versión 2.1 - Expansión de Contenido y Mejoras de UX (24 de Noviembre 2024)
+
+### ✨ Nuevas Características
+
+#### 1. **Selector de Número de Preguntas**
+- Agregado selector dinámico para elegir cantidad de preguntas (5-50)
+- Permite personalizar la sesión de ejercicio según preferencias
+- Modal intuitivo antes de iniciar cada ejercicio
+
+#### 2. **Palabras Esdrújulas Ampliadas**
+- Añadidas palabras esdrújulas a todos los niveles:
+  - **Grade 2**: +9 palabras esdrújulas 
+  - **Grade 3**: +6 palabras esdrújulas 
+  - **Grade 4**: +6 palabras esdrújulas 
+  - **Grade 5**: +7 palabras esdrújulas 
+  - **Grade 6**: +8 palabras esdrújulas
+- **Total**: +34 palabras nuevas (de 160 a 196 palabras)
+
+#### 3. **Limpieza de Acentos en Datos**
+- Removidas todas las tildes de la propiedad `text` en JSON
+- Removidas todas las tildes de la propiedad `syllables` en JSON
+- Mayor desafío para identificar sílaba tónica sin pistas visuales
+
+#### 4. **Distribución de Palabras por Nivel**
+- Grade 2: 41 palabras (10 más que versión anterior)
+- Grade 3: 38 palabras (6 más que versión anterior)
+- Grade 4: 38 palabras (6 más que versión anterior)
+- Grade 5: 39 palabras (7 más que versión anterior)
+- Grade 6: 40 palabras (8 más que versión anterior)
+
+### 🔧 Cambios Técnicos
+
+- Actualización de estructura JSON con todas las palabras sin tildes
+- Mejora en la representación de sílabas para mejor legibilidad
+- Corrección de clasificación de palabras (identificación correcta de aguda/llana/esdrújula)
+
+---
+
 ## Versión 2.0 - Mejoras Significativas (23 de Noviembre 2024)
 
 ### ✨ Nuevas Características

@@ -7,6 +7,7 @@ import { AppComponent } from './app.component';
 import { OrtographyComponent } from './components/ortography/ortography.component';
 import { AccentuationComponent } from './components/accentuation/accentuation.component';
 import { ClassificationComponent } from './components/classification/classification.component';
+import { HeaderComponent } from './components/header/header.component';
 import { CommonModule } from '@angular/common';
 
 @NgModule({
@@ -14,7 +15,8 @@ import { CommonModule } from '@angular/common';
     AppComponent,
     OrtographyComponent,
     AccentuationComponent,
-    ClassificationComponent
+    ClassificationComponent,
+    HeaderComponent
   ],
   imports: [
     BrowserModule,
