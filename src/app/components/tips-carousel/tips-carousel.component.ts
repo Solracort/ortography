@@ -1,4 +1,5 @@
 import { Component, OnInit } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-tips-carousel',
@@ -44,6 +45,8 @@ export class TipsCarouselComponent implements OnInit {
   currentIndex = 0;
   displayedTips: any[] = [];
 
+  constructor(private router: Router) {}
+
   ngOnInit(): void {
     this.updateDisplayedTips();
   }
@@ -70,4 +73,13 @@ export class TipsCarouselComponent implements OnInit {
     this.currentIndex = index;
     this.updateDisplayedTips();
   }
+
+  goToExercises(): void {
+    // Scroll to the exercises section
+    const exercisesSection = document.querySelector('app-ortography');
+    if (exercisesSection) {
+      exercisesSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  }
 }
+
