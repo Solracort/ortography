@@ -1,0 +1,39 @@
+<div class="tips-carousel-container">
+  <h2 class="carousel-title">📚 Consejos Ortográficos</h2>
+  
+  <div class="carousel-wrapper">
+    <button class="nav-button prev" (click)="previousTip()" aria-label="Anterior consejo">
+      ❮
+    </button>
+
+    <div class="carousel-content">
+      <div class="tips-grid">
+        <div *ngFor="let tip of displayedTips; let i = index" class="tip-card" [class.active]="i === 0">
+          <div class="tip-number">{{ (currentIndex + i) % tips.length + 1 }}/{{ tips.length }}</div>
+          <h3 class="tip-title">{{ tip.title }}</h3>
+          <p class="tip-description">{{ tip.description }}</p>
+        </div>
+      </div>
+    </div>
+
+    <button class="nav-button next" (click)="nextTip()" aria-label="Siguiente consejo">
+      ❯
+    </button>
+  </div>
+
+  <div class="carousel-indicators">
+    <button 
+      *ngFor="let tip of tips; let i = index"
+      class="indicator"
+      [class.active]="i === currentIndex"
+      (click)="goToTip(i)"
+      [attr.aria-label]="'Ir al consejo ' + (i + 1)">
+    </button>
+  </div>
+
+  <div class="carousel-footer">
+    <a href="#" class="cta-button" (click)="$event.preventDefault(); window.location.href='#/grade'">
+      ➜ Acceder a los Ejercicios
+    </a>
+  </div>
+</div>
