@@ -176,6 +176,16 @@
   transform: scale(1.05);
 }
 
+.exercise-btn.tertiary {
+  background: #28a745;
+  color: white;
+}
+
+.exercise-btn.tertiary:hover {
+  background: #218838;
+  transform: scale(1.05);
+}
+
 @keyframes fadeIn {
   from {
     opacity: 0;

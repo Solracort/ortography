@@ -1,0 +1,94 @@
+<div class="accent-writing-container">
+  <!-- Ejercicio -->
+  <div *ngIf="showExercise && currentWord" class="exercise-section">
+    <div class="question-counter">
+      Pregunta {{ currentWordIndex + 1 }} de {{ sessionWords.length }}
+    </div>
+
+    <div class="word-card">
+      <p class="instruction">Escribe esta palabra correctamente con su tilde:</p>
+      <div class="word-display">{{ currentWord.wrong }}</div>
+    </div>
+
+    <div class="input-section">
+      <input
+        type="text"
+        [(ngModel)]="userAnswer"
+        [disabled]="showResult"
+        class="answer-input"
+        placeholder="Escribe aquí la palabra con tilde"
+        (keyup.enter)="!showResult ? checkAnswer() : nextWord()"
+      />
+    </div>
+
+    <!-- Resultado -->
+    <div *ngIf="showResult" class="result-section" [ngClass]="isCorrect ? 'correct' : 'incorrect'">
+      <div class="result-message" *ngIf="isCorrect">
+        ✓ ¡Correcto! La respuesta es: <strong>{{ currentWord.correct }}</strong>
+      </div>
+      <div class="result-message" *ngIf="!isCorrect">
+        ✗ Incorrecto. La respuesta correcta es: <strong>{{ currentWord.correct }}</strong>
+      </div>
+    </div>
+
+    <!-- Botones -->
+    <div class="button-section">
+      <button
+        *ngIf="!showResult"
+        (click)="checkAnswer()"
+        class="btn btn-primary"
+      >
+        Verificar
+      </button>
+      <button
+        *ngIf="showResult"
+        (click)="nextWord()"
+        class="btn btn-primary"
+      >
+        Siguiente
+      </button>
+      <button
+        (click)="finishExercise()"
+        class="btn btn-secondary"
+      >
+        Terminar
+      </button>
+    </div>
+  </div>
+
+  <!-- Resultados -->
+  <div *ngIf="showResults" class="results-section">
+    <div class="results-card">
+      <h2>📊 Resultados</h2>
+      <div class="result-stats">
+        <div class="stat">
+          <span class="stat-label">Correctas:</span>
+          <span class="stat-value correct-count">{{ getCorrectCount() }}/{{ sessionAnswers.length }}</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Porcentaje:</span>
+          <span class="stat-value percentage">{{ getPercentage() }}%</span>
+        </div>
+      </div>
+
+      <div class="motivational-message">
+        {{ getMotivationalMessage() }}
+      </div>
+
+      <div class="answers-review">
+        <h3>Revisión de Respuestas</h3>
+        <div class="answer-item" *ngFor="let answer of sessionAnswers">
+          <div class="answer-row" [ngClass]="answer.correct ? 'correct' : 'incorrect'">
+            <span class="icon">{{ answer.correct ? '✓' : '✗' }}</span>
+            <span class="user-input">{{ answer.userAnswer }}</span>
+            <span class="correct-answer">{{ answer.word }}</span>
+          </div>
+        </div>
+      </div>
+
+      <button (click)="resetExercise()" class="btn btn-primary">
+        Volver a Intentar
+      </button>
+    </div>
+  </div>
+</div>

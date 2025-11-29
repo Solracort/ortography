@@ -1,0 +1,29 @@
+<div class="rules-container">
+  <!-- Vista de Reglas -->
+  <div *ngIf="!selectedRule" class="rules-view">
+    <h2 class="rules-title">📚 Reglas de Ortografía</h2>
+    <p class="rules-subtitle">Selecciona una categoría para aprender más</p>
+    
+    <div class="rules-grid">
+      <button 
+        *ngFor="let rule of rules"
+        (click)="selectRule(rule.id)"
+        class="rule-card"
+        [attr.aria-label]="rule.label">
+        <div class="rule-icon">{{ rule.icon }}</div>
+        <h3 class="rule-name">{{ rule.label }}</h3>
+        <p class="rule-description">{{ rule.description }}</p>
+        <span class="rule-arrow">→</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Vista de Detalle de Regla -->
+  <div *ngIf="selectedRule" class="rule-detail">
+    <button class="back-button" (click)="goBack()">
+      ← Volver
+    </button>
+    
+    <app-rule-carousel [ruleId]="selectedRule"></app-rule-carousel>
+  </div>
+</div>

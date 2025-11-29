@@ -1,4 +1,4 @@
-<app-header (homeClicked)="onHomeClicked()"></app-header>
-<app-tips-carousel (accessExercises)="onAccessExercises()"></app-tips-carousel>
+<app-header (homeClicked)="onHomeClicked()" (exercisesClicked)="onAccessExercises()"></app-header>
+<app-rules (accessExercises)="onAccessExercises()"></app-rules>
 <app-ortography #ortography></app-ortography>
 <router-outlet></router-outlet>

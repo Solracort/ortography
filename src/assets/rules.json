@@ -1,0 +1,310 @@
+{
+  "accent": [
+    {
+      "id": "accent-1",
+      "title": "Palabras Agudas",
+      "details": [
+        "Las palabras agudas llevan tilde cuando terminan en vocal, n o s.",
+        "Ejemplos: café, sofá, común, jamás, compás"
+      ],
+      "examples": ["café", "sofá", "común", "jamás", "compás"]
+    },
+    {
+      "id": "accent-2",
+      "title": "Palabras Llanas",
+      "details": [
+        "Las palabras llanas llevan tilde cuando NO terminan en vocal, n o s.",
+        "Ejemplos: árbol, cárcel, lápiz, mármol, ángel"
+      ],
+      "examples": ["árbol", "cárcel", "lápiz", "mármol", "ángel"]
+    },
+    {
+      "id": "accent-3",
+      "title": "Palabras Esdrújulas",
+      "details": [
+        "Todas las palabras esdrújulas y sobreesdrújulas llevan tilde.",
+        "Ejemplos: página, música, lámpara, teléfono, matemáticas"
+      ],
+      "examples": ["página", "música", "lámpara", "teléfono", "matemáticas"]
+    }
+  ],
+  "general": [
+    {
+      "id": "general-1",
+      "title": "Uso de Mayúsculas",
+      "details": [
+        "Se escriben con mayúscula los nombres propios, al inicio de una oración y después de punto.",
+        "Ejemplos: María, España, El gato es negro."
+      ],
+      "examples": ["María", "España", "Juan", "Barcelona"]
+    },
+    {
+      "id": "general-2",
+      "title": "D Final de Palabra",
+      "details": [
+        "Se escribe D a final de palabra cuando el plural lo hace en DES.",
+        "Ejemplos: verdad (verdades), ciudad (ciudades), virtud (virtudes), libertad (libertades)"
+      ],
+      "examples": ["verdad", "ciudad", "virtud", "libertad", "mitad"]
+    },
+    {
+      "id": "general-3",
+      "title": "Z Final de Palabra",
+      "details": [
+        "Se escribe Z a final de palabra cuando el plural lo hace en CES.",
+        "Ejemplos: voz (voces), cruz (cruces), luz (luces), pez (peces), capaz (capaces)"
+      ],
+      "examples": ["voz", "cruz", "luz", "pez", "capaz"]
+    }
+  ],
+  "verbs": [
+    {
+      "id": "verbs-1",
+      "title": "H en Verbos Conjugados",
+      "details": [
+        "Se escribe HE, HA, HAS, HAN (con H) cuando la palabra siguiente termina en -ado, -ido, -so, -to, -cho o cuando le sigue 'de'.",
+        "Ejemplos: he llegado, ha salido, han visto, he de ir, hemos de partir"
+      ],
+      "examples": ["he llegado", "ha salido", "han visto", "he de ir", "hemos de partir"]
+    },
+    {
+      "id": "verbs-2",
+      "title": "J en Verbos",
+      "details": [
+        "Se escriben con J los tiempos de verbos que en infinitivo no llevan ni J ni G.",
+        "Ejemplos: decir→dije, traer→traje, conducir→conduje, producir→produje"
+      ],
+      "examples": ["dije", "traje", "conduje", "produje", "reduje"]
+    },
+    {
+      "id": "verbs-3",
+      "title": "V en Verbos",
+      "details": [
+        "Se escriben con V los tiempos de verbos que en infinitivo no llevan ni B ni V.",
+        "Ejemplos: tener→tuve, andar→anduve, estar→estuve, haber→hube"
+      ],
+      "examples": ["tuve", "anduve", "estuve", "hube", "supe"]
+    },
+    {
+      "id": "verbs-4",
+      "title": "Y en Verbos",
+      "details": [
+        "Se escriben con Y los tiempos de verbos que en infinitivo no llevan ni LL ni Y.",
+        "Ejemplos: oír→oyó, caer→cayó, creer→creyó, leer→leyó, construir→construyó"
+      ],
+      "examples": ["oyó", "cayó", "creyó", "leyó", "construyó"]
+    }
+  ],
+  "h": [
+    {
+      "id": "h-1",
+      "title": "Palabras que Comienzan con HIPO-, HIDRO-, HIPER-",
+      "details": [
+        "Las palabras que comienzan con los prefijos HIPO-, HIDRO- e HIPER- siempre se escriben con H.",
+        "Ejemplos: hipopótamo, hipótesis, hidratación, hidroeléctrica, hiperactividad, hipertensión"
+      ],
+      "examples": ["hipopótamo", "hipótesis", "hidratación", "hidroeléctrica", "hiperactividad"]
+    },
+    {
+      "id": "h-2",
+      "title": "Palabras que Comienzan con HUE-, HUI-, HIA-, HIE-",
+      "details": [
+        "Las palabras que comienzan con HUE-, HUI-, HIA- e HIE- siempre se escriben con H.",
+        "Ejemplos: hueso, huella, huerta, huida, hielo, hierro, hiato"
+      ],
+      "examples": ["hueso", "huella", "huerta", "huida", "hielo", "hierro", "hiato"]
+    },
+    {
+      "id": "h-3",
+      "title": "Palabras que Comienzan con HU + M + Vocal",
+      "details": [
+        "Las palabras que comienzan con HU seguido de M y una vocal siempre se escriben con H.",
+        "Ejemplos: humanidad, humano, humedad, humilde, humo, humillar"
+      ],
+      "examples": ["humanidad", "humano", "humedad", "humilde", "humo", "humillar"]
+    },
+    {
+      "id": "h-4",
+      "title": "Verbos: HABER, HACER, HABLAR, HALLAR, HABILITAR",
+      "details": [
+        "Todos los tiempos de los verbos haber, hacer, hablar, hallar y habilitar se escriben con H.",
+        "Ejemplos: he, has, ha, habían, hago, haces, hace, hablamos, hallan, habilita"
+      ],
+      "examples": ["he", "has", "ha", "habían", "hago", "haces", "hablamos", "hallan", "habilita"]
+    }
+  ],
+  "b": [
+    {
+      "id": "b-1",
+      "title": "Regla de la B",
+      "details": [
+        "Se escriben con B: todas las formas del verbo 'estar' y 'haber' en imperfecto.",
+        "También: palabras que llevan el sonido 'b' fuerte como: blanca, bruja, obtener"
+      ],
+      "examples": ["estaba", "habían", "blanca", "bruja", "obtener"]
+    },
+    {
+      "id": "b-2",
+      "title": "B después de M",
+      "details": [
+        "Siempre se escribe B después de M: mb.",
+        "Ejemplos: cambio, sombra, embargo, combinación, ambiente"
+      ],
+      "examples": ["cambio", "sombra", "embargo", "combinación", "ambiente"]
+    }
+  ],
+  "v": [
+    {
+      "id": "v-1",
+      "title": "Regla de la V",
+      "details": [
+        "Se escriben con V: después de 'n' o 'd' (excepto después de 'b').",
+        "También: palabras que comienzan con 'ad-', 'ev-', 'of-', 'ol-', 'ov-'"
+      ],
+      "examples": ["invento", "adverbio", "evento", "oveja", "civismo"]
+    },
+    {
+      "id": "v-2",
+      "title": "Adjetivos Terminados en -ivo/-iva",
+      "details": [
+        "Los adjetivos que terminan en -ivo o -iva se escriben con V.",
+        "Ejemplos: activo, creativo, positiva, negativa, primitivo"
+      ],
+      "examples": ["activo", "creativo", "positiva", "negativa", "primitivo"]
+    }
+  ],
+  "m": [
+    {
+      "id": "m-1",
+      "title": "M antes de P y B",
+      "details": [
+        "Se escribe M (no N) antes de las letras P y B.",
+        "Ejemplos: campo, tiempo, número, cambio, rombo"
+      ],
+      "examples": ["campo", "tiempo", "número", "cambio", "rombo"]
+    },
+    {
+      "id": "m-2",
+      "title": "M al Final de Palabra",
+      "details": [
+        "Algunas palabras terminan en M, especialmente palabras de origen latino.",
+        "Ejemplos: álbum, máximum, ídolum, résumé"
+      ],
+      "examples": ["álbum", "máximum", "ídolum", "résumé"]
+    }
+  ],
+  "g-j": [
+    {
+      "id": "g-j-1",
+      "title": "Palabras que Comienzan por IN-",
+      "details": [
+        "Las palabras que comienzan por IN- seguido de G se escriben con G.",
+        "Ejemplos: ingenio, ingeniero, ingerir, ingestión"
+      ],
+      "examples": ["ingenio", "ingeniero", "ingerir", "ingestión"]
+    },
+    {
+      "id": "g-j-2",
+      "title": "Palabras que Comienzan por GEN-",
+      "details": [
+        "Las palabras que comienzan por GEN- siempre se escriben con G.",
+        "Ejemplos: género, generación, general, genética, genio, gente"
+      ],
+      "examples": ["género", "generación", "general", "genética", "genio", "gente"]
+    },
+    {
+      "id": "g-j-3",
+      "title": "Palabras que Terminan en -GEN",
+      "details": [
+        "Las palabras que terminan en -GEN se escriben con G.",
+        "Ejemplos: origen, virgen, margen, imagen, oxígeno, nitrógeno"
+      ],
+      "examples": ["origen", "virgen", "margen", "imagen", "oxígeno", "nitrógeno"]
+    },
+    {
+      "id": "g-j-4",
+      "title": "Palabras que Terminan en -GER y -GIR",
+      "details": [
+        "Las palabras que terminan en -GER y -GIR se escriben con G (excepto: mujer, tejer, crujir).",
+        "Ejemplos: coger, recoger, proteger, dirigir, corregir, exigir"
+      ],
+      "examples": ["coger", "recoger", "proteger", "dirigir", "corregir", "exigir"]
+    },
+    {
+      "id": "g-j-5",
+      "title": "Palabras que Empiezan o Terminan en -AJE y -JE",
+      "details": [
+        "Las palabras que empiezan o terminan en -AJE o -JE se escriben con J.",
+        "Ejemplos: ajeno, aje (pasado), mensaje, viaje, equipaje, garaje, traje"
+      ],
+      "examples": ["ajeno", "mensaje", "viaje", "equipaje", "garaje", "traje"]
+    },
+    {
+      "id": "g-j-6",
+      "title": "Palabras que Terminan en -JERO, -JERA, -JERÍA y -JEAR",
+      "details": [
+        "Las palabras que terminan en -JERO, -JERA, -JERÍA y -JEAR se escriben con J.",
+        "Ejemplos: relojero, extranjera, relojería, conserjería, otear, cojear, hojear"
+      ],
+      "examples": ["relojero", "extranjera", "relojería", "conserjería", "cojear", "hojear"]
+    }
+  ],
+  "ll-x": [
+    {
+      "id": "ll-x-1",
+      "title": "Palabras que Empiezan por FA-, FO-, FU-",
+      "details": [
+        "Se escriben con LL las palabras que empiezan por FA-, FO- o FU-.",
+        "Ejemplos: falla, falleba, fallido, follaje, folleto, fullería"
+      ],
+      "examples": ["falla", "falleba", "fallido", "follaje", "folleto", "fullería"]
+    },
+    {
+      "id": "ll-x-2",
+      "title": "Palabras que Terminan en -ILLO e -ILLA",
+      "details": [
+        "Se escriben con LL las palabras que terminan en -ILLO o -ILLA.",
+        "Ejemplos: sencillo, bolsillo, piquillo, milla, tortilla, silla, villa"
+      ],
+      "examples": ["sencillo", "bolsillo", "piquillo", "milla", "tortilla", "silla"]
+    },
+    {
+      "id": "ll-x-3",
+      "title": "Palabras que Empiezan por EXTRA-",
+      "details": [
+        "Se escriben con X las palabras que empiezan por EXTRA-.",
+        "Ejemplos: extraño, extraordinario, extranjero, extraterrestre, extravagante"
+      ],
+      "examples": ["extraño", "extraordinario", "extranjero", "extraterrestre", "extravagante"]
+    },
+    {
+      "id": "ll-x-4",
+      "title": "X Delante de PLA-, PLE-, PLI-, PLO-, PRE-, PRI-, PRO-",
+      "details": [
+        "Se escriben con X delante de las sílabas PLA-, PLE-, PLI-, PLO-, PRE-, PRI-, PRO-.",
+        "Ejemplos: explanada, explicación, exploración, exprés, expresión, próximo"
+      ],
+      "examples": ["explanada", "explicación", "exploración", "exprés", "expresión", "próximo"]
+    }
+  ],
+  "c-z": [
+    {
+      "id": "cz-1",
+      "title": "C y Z ante E e I",
+      "details": [
+        "Ante E e I, C y Z tienen el mismo sonido (theta).",
+        "Usa C o Z según la etimología de la palabra: centro/zona, cebra/zanahoria"
+      ],
+      "examples": ["centro", "zona", "cebra", "zanahoria", "cielo"]
+    },
+    {
+      "id": "cz-2",
+      "title": "C y Z ante A, O, U",
+      "details": [
+        "Ante A, O, U: C suena fuerte (carro, coco, cuento) y Z fuerte también (zapato, zorro, zumo).",
+        "Aquí C y Z NO tienen el mismo sonido."
+      ],
+      "examples": ["carro", "coco", "cuento", "zapato", "zorro"]
+    }
+  ]
+}

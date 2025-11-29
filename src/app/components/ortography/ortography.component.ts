@@ -24,9 +24,10 @@ export class OrtographyComponent implements OnInit {
   
   showAccentuationExercise = false;
   showClassificationExercise = false;
+  showAccentWritingExercise = false;
   showResultsModal = false;
   exerciseResults: ExerciseResult | null = null;
-  lastExerciseType: 'accentuation' | 'classification' | null = null;
+  lastExerciseType: 'accentuation' | 'classification' | 'accent-writing' | null = null;
 
   constructor() {}
 
@@ -42,12 +43,14 @@ export class OrtographyComponent implements OnInit {
     this.selectedGrade = grade;
     this.showAccentuationExercise = false;
     this.showClassificationExercise = false;
+    this.showAccentWritingExercise = false;
   }
 
   startAccentuationExercise(): void {
     if (this.selectedGrade) {
       this.showAccentuationExercise = true;
       this.showClassificationExercise = false;
+      this.showAccentWritingExercise = false;
     }
   }
 
@@ -55,6 +58,15 @@ export class OrtographyComponent implements OnInit {
     if (this.selectedGrade) {
       this.showClassificationExercise = true;
       this.showAccentuationExercise = false;
+      this.showAccentWritingExercise = false;
+    }
+  }
+
+  startAccentWritingExercise(): void {
+    if (this.selectedGrade) {
+      this.showAccentWritingExercise = true;
+      this.showAccentuationExercise = false;
+      this.showClassificationExercise = false;
     }
   }
 
@@ -78,6 +90,8 @@ export class OrtographyComponent implements OnInit {
       this.startAccentuationExercise();
     } else if (this.lastExerciseType === 'classification') {
       this.startClassificationExercise();
+    } else if (this.lastExerciseType === 'accent-writing') {
+      this.startAccentWritingExercise();
     }
   }
 
@@ -85,6 +99,7 @@ export class OrtographyComponent implements OnInit {
     this.selectedGrade = null;
     this.showAccentuationExercise = false;
     this.showClassificationExercise = false;
+    this.showAccentWritingExercise = false;
     this.showResultsModal = false;
     this.exerciseResults = null;
   }
@@ -92,6 +107,7 @@ export class OrtographyComponent implements OnInit {
   backToExerciseSelection(): void {
     this.showAccentuationExercise = false;
     this.showClassificationExercise = false;
+    this.showAccentWritingExercise = false;
     this.showResultsModal = false;
     this.exerciseResults = null;
   }

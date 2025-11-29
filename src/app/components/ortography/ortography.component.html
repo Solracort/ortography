@@ -17,7 +17,7 @@
   </div>
 
   <!-- Menú de Ejercicios -->
-  <div *ngIf="showGradeSelection && selectedGrade && !showAccentuationExercise && !showClassificationExercise && !showResultsModal" class="exercise-menu">
+  <div *ngIf="showGradeSelection && selectedGrade && !showAccentuationExercise && !showClassificationExercise && !showAccentWritingExercise && !showResultsModal" class="exercise-menu">
     <div class="header">
       <button class="back-btn" (click)="goBack()">← Atrás</button>
       <h2>{{ getGradeLabel() }}</h2>
@@ -42,6 +42,16 @@
         <button 
           (click)="startClassificationExercise()"
           class="exercise-btn secondary">
+          Comenzar
+        </button>
+      </div>
+
+      <div class="exercise-card" *ngIf="selectedGrade === 6">
+        <h3>✍️ Escribir con Tilde</h3>
+        <p>Escribe correctamente las palabras con sus tildes acentuales</p>
+        <button 
+          (click)="startAccentWritingExercise()"
+          class="exercise-btn tertiary">
           Comenzar
         </button>
       </div>
@@ -70,6 +80,16 @@
       [grade]="selectedGrade"
       (finishExercise)="onClassificationFinish($event)">
     </app-classification>
+  </div>
+
+  <!-- Ejercicio de Escritura con Tilde -->
+  <div *ngIf="showAccentWritingExercise && selectedGrade">
+    <div class="header">
+      <button class="back-btn" (click)="backToExerciseSelection()">← Atrás</button>
+      <h2>Escribir Palabras con Tilde</h2>
+    </div>
+    <app-accent-writing [grade]="selectedGrade">
+    </app-accent-writing>
   </div>
 
   <!-- Modal de Resultados -->

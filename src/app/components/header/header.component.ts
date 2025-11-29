@@ -7,8 +7,13 @@ import { Component, Output, EventEmitter } from '@angular/core';
 })
 export class HeaderComponent {
   @Output() homeClicked = new EventEmitter<void>();
+  @Output() exercisesClicked = new EventEmitter<void>();
 
   goHome(): void {
     this.homeClicked.emit();
+  }
+
+  goToExercises(): void {
+    this.exercisesClicked.emit();
   }
 }

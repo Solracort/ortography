@@ -1,0 +1,51 @@
+<div class="rule-carousel-container" *ngIf="currentRule">
+  <div class="rule-detail-box">
+    <h2 class="rule-title">{{ currentRule.title }}</h2>
+
+    <div class="rule-details">
+      <p *ngFor="let detail of currentRule.details" class="detail-item">
+        {{ detail }}
+      </p>
+    </div>
+
+    <div class="rule-examples" *ngIf="currentRule.examples && currentRule.examples.length > 0">
+      <h3 class="examples-title">Ejemplos:</h3>
+      <div class="examples-list">
+        <span *ngFor="let example of currentRule.examples" class="example-badge">
+          {{ example }}
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <div class="carousel-controls">
+    <button 
+      class="nav-button prev-button" 
+      (click)="previousRule()"
+      [disabled]="currentRuleIndex === 0"
+      title="Regla anterior"
+    >
+      ← Anterior
+    </button>
+
+    <div class="progress-indicator">
+      <span class="progress-text">{{ currentRuleIndex + 1 }} / {{ rules.length }}</span>
+      <div class="progress-bar">
+        <div class="progress-fill" [style.width.%]="ruleProgress"></div>
+      </div>
+    </div>
+
+    <button 
+      class="nav-button next-button" 
+      (click)="nextRule()"
+      [disabled]="currentRuleIndex === rules.length - 1"
+      title="Siguiente regla"
+    >
+      Siguiente →
+    </button>
+  </div>
+</div>
+
+<div class="no-rules" *ngIf="!currentRule">
+  <p>Las reglas para esta categoría serán agregadas próximamente.</p>
+</div>
