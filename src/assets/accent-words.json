@@ -24,7 +24,7 @@
   { "correct": "matemáticas", "wrong": "matematicas" },
   { "correct": "biología", "wrong": "biologia" },
   { "correct": "geografía", "wrong": "geografia" },
-  { "correct": "historia", "wrong": "historia" },
+  { "correct": "historia", "wrong": "istoria" },
   { "correct": "física", "wrong": "fisica" },
   { "correct": "química", "wrong": "quimica" },
   { "correct": "política", "wrong": "politica" },
@@ -36,7 +36,7 @@
   { "correct": "poesía", "wrong": "poesia" },
   { "correct": "energía", "wrong": "energia" },
   { "correct": "alegría", "wrong": "alegria" },
-  { "correct": "compañía", "wrong": "compania" },
+  { "correct": "compañía", "wrong": "compañia" },
   { "correct": "garantía", "wrong": "garantia" },
   { "correct": "fantasía", "wrong": "fantasia" },
   { "correct": "melancolía", "wrong": "melancolia" },
@@ -91,6 +91,8 @@
   { "correct": "cinematografía", "wrong": "cinematografia" },
   { "correct": "democracia", "wrong": "democracia" },
   { "correct": "aristocracia", "wrong": "aristocracia" },
+  { "correct": "envidia", "wrong": "embidia" },
+  { "correct": "campeón", "wrong": "canpeon"},
   { "correct": "burocracia", "wrong": "burocracia" },
   { "correct": "idiosincrasia", "wrong": "idiosincrasia" },
   { "correct": "elegancia", "wrong": "elegancia" },
@@ -100,5 +102,6 @@
   { "correct": "sustancia", "wrong": "sustancia" },
   { "correct": "instancia", "wrong": "instancia" },
   { "correct": "circunstancia", "wrong": "circunstancia" },
-  { "correct": "arrogancia", "wrong": "arrogancia" }
+  { "correct": "arrogancia", "wrong": "arrogancia" },
+  { "correct": "huracán", "wrong": "uracan" }
 ]

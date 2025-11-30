@@ -54,13 +54,13 @@ export class RulesComponent implements OnInit {
     { 
       id: 'c-z', 
       label: 'Regla de C-Z',
-      icon: 'C',
+      icon: 'C-Z',
       description: 'Uso correcto de C y Z'
     },
     { 
       id: 'g-j', 
       label: 'Regla de G-J',
-      icon: 'G',
+      icon: 'G-J',
       description: 'Uso correcto de G y J'
     },
     { 

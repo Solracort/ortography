@@ -81,9 +81,9 @@
       "title": "V en Verbos",
       "details": [
         "Se escriben con V los tiempos de verbos que en infinitivo no llevan ni B ni V.",
-        "Ejemplos: tener→tuve, andar→anduve, estar→estuve, haber→hube"
+        "Ejemplos: tener→tuve, andar→anduve, estar→estuve"
       ],
-      "examples": ["tuve", "anduve", "estuve", "hube", "supe"]
+      "examples": ["tuve", "anduve", "estuve"]
     },
     {
       "id": "verbs-4",
@@ -138,19 +138,59 @@
       "id": "b-1",
       "title": "Regla de la B",
       "details": [
-        "Se escriben con B: todas las formas del verbo 'estar' y 'haber' en imperfecto.",
-        "También: palabras que llevan el sonido 'b' fuerte como: blanca, bruja, obtener"
+        "Se escriben con B después de M"
       ],
-      "examples": ["estaba", "habían", "blanca", "bruja", "obtener"]
+      "examples": ["embargo", "embarazo", "tambor", "cambiar"]
     },
     {
       "id": "b-2",
-      "title": "B después de M",
+      "title": "Regla de la B",
       "details": [
-        "Siempre se escribe B después de M: mb.",
-        "Ejemplos: cambio, sombra, embargo, combinación, ambiente"
+        "Se escriben con B las terminaciones verbales -ABA -ABAS -ÁBAMOS -ABAN -ABAIS",
+        "Pretérito imperfecto de los verbos de la primera conjugación (-ar)"
       ],
-      "examples": ["cambio", "sombra", "embargo", "combinación", "ambiente"]
+      "examples": ["cantaba", "jugabas", "trabajábamos", "estudiaban", "bailabais"]
+    },
+    {
+      "id": "b-3",
+      "title": "Regla de la B",
+      "details": [
+        "Se escriben con B los verbos terminados -BIR",
+        "Menos: hervir, servir, vivir"
+      ],
+      "examples": ["recibir", "escribir", "subir", "prohibir"]
+    },
+    {
+      "id": "b-4",
+      "title": "Regla de la B",
+      "details": [
+        "Se escriben con B las formas del verbo 'HABER'"
+      ],
+      "examples": ["había", "habías", "habíamos", "habían", "habíais"]
+    },
+    {
+      "id": "b-5",
+      "title": "Regla de la B",
+      "details": [
+        "Se escriben con B las palabras que empiezan con BU- BUR- BUR"
+      ],
+      "examples": ["bueno", "burla", "burro", "buscar"]
+    },
+    {
+      "id": "b-6",
+      "title": "Regla de la B",
+      "details": [
+        "Se escriben con B los prefijos BI- BIS- BIZ-"
+      ],
+      "examples": ["bilingüe", "bisnieto", "bizcocho", "bisturi"]
+    },
+    {
+      "id": "b-7",
+      "title": "Regla de la B",
+      "details": [
+        "Se escriben con B las palabras que terminan en -BUNDO -BUNDA -BILIDAD"
+      ],
+      "examples": ["moribundo", "amabilidad", "sensibilidad"]
     }
   ],
   "v": [
@@ -158,19 +198,77 @@
       "id": "v-1",
       "title": "Regla de la V",
       "details": [
-        "Se escriben con V: después de 'n' o 'd' (excepto después de 'b').",
-        "También: palabras que comienzan con 'ad-', 'ev-', 'of-', 'ol-', 'ov-'"
+        "Se escriben con V: las palabras que empiezan por DI-",
+        "Menos: dibujo, dibujar, dibujante"
       ],
-      "examples": ["invento", "adverbio", "evento", "oveja", "civismo"]
+      "examples": ["divino", "diversión"]
     },
     {
       "id": "v-2",
-      "title": "Adjetivos Terminados en -ivo/-iva",
+      "title": "Regla de la V",
       "details": [
-        "Los adjetivos que terminan en -ivo o -iva se escriben con V.",
-        "Ejemplos: activo, creativo, positiva, negativa, primitivo"
+        "Se escriben con V las palabras que empiezan por VICE- VILLA-",
+        "Menos: billar, bíceps"
       ],
-      "examples": ["activo", "creativo", "positiva", "negativa", "primitivo"]
+      "examples": ["viceversa", "villancico"]
+    },
+    {
+      "id": "v-3",
+      "title": "Regla de la V",
+      "details": [
+        "Se escriben con V las palabras que empiezan por AD-"
+      ],
+      "examples": ["adversario", "adverbio"]
+    },
+    {
+      "id": "v-4",
+      "title": "Regla de la V",
+      "details": [
+        "Se escriben con V las palabras que empiezan por LLA- LLE- LLO- LLU"
+      ],
+      "examples": ["llama", "lluvia", "lleno", "llorar"]
+    },
+    {
+      "id": "v-5",
+      "title": "Regla de la V",
+      "details": [
+        "Se escriben con V las palabras que empiezan por PRE- PRI- PRO- POL-",
+        "Menos: probar, probeta"
+      ],
+      "examples": ["prevenir", "privar", "provecho", "polvo"]
+    },
+    {
+      "id": "v-6",
+      "title": "Regla de la V",
+      "details": [
+        "Se escriben con V las palabras que terminan en -VENIR"
+      ],
+      "examples": ["convenir", "provenir", "intervenir"]
+    },
+    {
+      "id": "v-7",
+      "title": "Regla de la V",
+      "details": [
+        "Se escriben con V las palabras que terminan en -AVA -AVE -EVA -EVE -IVA -IVE -AVO -EVO -IVO",
+        "Menos: jarabe, cabo, prueba, arriba, reciba...."
+      ],
+      "examples": ["nieve", "cautivo", "ave"]
+    },
+    {
+      "id": "v-8",
+      "title": "Regla de la V",
+      "details": [
+        "Se escriben con V las palabras que terminan en -TIVO -TIVA -TIVAMENTE"
+      ],
+      "examples": ["activo", "nativa", "relativamente"]
+    },
+    {
+      "id": "v-9",
+      "title": "Regla de la V",
+      "details": [
+        "Se escriben con V los nombres de números y las estaciones de año"
+      ],
+      "examples": ["nueve", "veinte", "verano", "invierno"]
     }
   ],
   "m": [
@@ -185,12 +283,12 @@
     },
     {
       "id": "m-2",
-      "title": "M al Final de Palabra",
+      "title": "Regla de la M",
       "details": [
-        "Algunas palabras terminan en M, especialmente palabras de origen latino.",
-        "Ejemplos: álbum, máximum, ídolum, résumé"
+        "Se escribe con M a final de sílaba cuando la siguiente empieza por -NA -NE -NI -NO",
+        "Menos: perenne"
       ],
-      "examples": ["álbum", "máximum", "ídolum", "résumé"]
+      "examples": ["columna", "alumno", "amnesia", "omnisciente", "inmortal"]
     }
   ],
   "g-j": [
@@ -290,21 +388,36 @@
   "c-z": [
     {
       "id": "cz-1",
-      "title": "C y Z ante E e I",
+      "title": "Regla de la C",
       "details": [
-        "Ante E e I, C y Z tienen el mismo sonido (theta).",
-        "Usa C o Z según la etimología de la palabra: centro/zona, cebra/zanahoria"
+        "Se escriben con C cuando la palabra termina en -CIÓN"
       ],
-      "examples": ["centro", "zona", "cebra", "zanahoria", "cielo"]
+      "examples": ["acción", "educación", "nación", "información", "canción"]
     },
     {
       "id": "cz-2",
-      "title": "C y Z ante A, O, U",
+      "title": "Regla de la C",
       "details": [
-        "Ante A, O, U: C suena fuerte (carro, coco, cuento) y Z fuerte también (zapato, zorro, zumo).",
-        "Aquí C y Z NO tienen el mismo sonido."
+        "Se escriben con C cuando la palabra termina en -CITO -CILLO CITA"
       ],
-      "examples": ["carro", "coco", "cuento", "zapato", "zorro"]
+      "examples": ["panecito", "cafecillo", "casita", "dificilillo", "momentecito"]
+    },
+    {
+      "id": "cz-3",
+      "title": "Regla de la Z",
+      "details": [
+        "Se escriben con Z los sustantivos que terminan en -ANZA -EZ -EZA -EZNO -ZUELO"
+      ],
+      "examples": ["esperanza", "belleza", "niñez", "lobezno", "anzuelo"]
+    },
+    {
+      "id": "cz-4",
+      "title": "Regla de la Z",
+      "details": [
+        "Se escriben con Z las palabras que terminan en -ZO -ZA",
+        "Aumentativos y nombres cómunes"
+      ],
+      "examples": ["golpazo", "manaza", "librazo", "mujeraza", "cabeza"]
     }
   ]
 }
